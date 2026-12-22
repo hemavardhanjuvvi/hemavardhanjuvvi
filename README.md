@@ -8,11 +8,6 @@
 
 Heat Transfer & Thermofluids · Mechanics & Materials · Biomechanics · Robotics & Mechanical Design · Lab Automation · Simulation
 
-### 🧪 Research
-
-- **NeuMove Lab, Northeastern University** (Prof. Seungmoon Song) · remote research project *(Dec 2026 – present)*<br>
-  Training walking controllers for a full-body muscle model in [DiffNeuSim](https://arxiv.org/abs/2611.41579), the lab's GPU simulator
-
 ### 🚀 Featured Projects
 
 <table>
@@ -47,13 +42,6 @@ More about each one: [**Crosscurrents**](https://github.com/hemu171/Crosscurrent
 **CAD & simulation:** SOLIDWORKS · Fusion 360 · AutoCAD · Ansys Electronics Desktop · finite element analysis<br>
 **Wet lab:** enzyme assays · microscopy · microbial culture · spectrophotometry · chromatography · gel electrophoresis<br>
 **Workshop:** machining · welding · fitting
-
-### 🏁 Teams
-
-- **IKRG Club** · go-kart chassis: front and side impact simulations and test reports; also a small picking machine designed in SOLIDWORKS
-- **CRISS Robotics** · robotic arm base: gear train, bearings, assembly and part drawings
-- **Team Anant**, student satellite · 2.5 GHz antenna design in Ansys, link budget and error correction
-- **Firewallz** · head of the team that ran entry and security for 1,400+ participants and guests
 
 ### 📫 Contact
 
