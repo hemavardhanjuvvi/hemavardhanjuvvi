@@ -1,6 +1,6 @@
 <img src="img/banner.png" alt="Hemavardhan Juvvi, mechanical engineering and biology, BITS Pilani">
 
-**Website:** [hemavardhanjuvvi.github.io](https://hemavardhanjuvvi.github.io)
+**[Portfolio](https://hemavardhanjuvvi.github.io)**
 
 ### 🎓 Education
 
