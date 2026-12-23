@@ -1,5 +1,7 @@
 <img src="img/banner.png" alt="Hemavardhan Juvvi, mechanical engineering and biology, BITS Pilani">
 
+**Website:** [hemu171.github.io](https://hemu171.github.io) · [Repo](https://github.com/hemu171/hemu171.github.io)
+
 ### 🎓 Education
 
 - **B.E. Mechanical Engineering + M.Sc. Biological Sciences**, integrated dual degree, BITS Pilani *(2024 – 2029)*
