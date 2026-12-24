@@ -31,6 +31,7 @@ More about each one: [**Crosscurrents**](https://github.com/hemavardhanjuvvi/Cro
 
 ### 🌍 Merged into Other Projects
 
+- [**AeroSandbox**](https://github.com/peterdsharpe/AeroSandbox/pull/202) · corrected the wing leading edge mass estimate for human-powered aircraft
 - [**TESPy**](https://github.com/oemof/tespy/pull/1173) · corrected the friction factor equations in the docs
 - [**svMultiPhysics**](https://github.com/SimVascular/svMultiPhysics/pull/898) · the tool that compares solver histories no longer accepts malformed rows
 - [**gym-pybullet-drones**](https://github.com/learnsyslab/gym-pybullet-drones/pull/338) · removed a plotting option that changed logged motor data
