@@ -17,6 +17,12 @@ Heat Transfer & Thermofluids · Mechanics & Materials · Biomechanics · Robotic
 <td width="25%" valign="top"><a href="https://hemavardhanjuvvi.github.io/GaitLoop/"><img src="https://raw.githubusercontent.com/hemavardhanjuvvi/Crosscurrents/main/img/gaitloop.png" alt="GaitLoop"></a><br><sub>A leg simulator that runs the real firmware of an exoskeleton<br><a href="https://hemavardhanjuvvi.github.io/GaitLoop/">Live demo</a> · <a href="https://github.com/hemavardhanjuvvi/GaitLoop">Code</a></sub></td>
 <td width="25%" valign="top"><a href="https://hemavardhanjuvvi.github.io/OsteoGrid/"><img src="https://raw.githubusercontent.com/hemavardhanjuvvi/Crosscurrents/main/img/osteogrid.png" alt="OsteoGrid"></a><br><sub>Bone that rebuilds itself around the load it carries<br><a href="https://hemavardhanjuvvi.github.io/OsteoGrid/">Live demo</a> · <a href="https://github.com/hemavardhanjuvvi/OsteoGrid">Code</a></sub></td>
 <td width="25%" valign="top"><a href="https://hemavardhanjuvvi.github.io/PlateTwin/"><img src="https://raw.githubusercontent.com/hemavardhanjuvvi/Crosscurrents/main/img/platetwin.png" alt="PlateTwin"></a><br><sub>How far off a pipetting robot's plate really is<br><a href="https://hemavardhanjuvvi.github.io/PlateTwin/">Live demo</a> · <a href="https://github.com/hemavardhanjuvvi/PlateTwin">Code</a></sub></td>
+<td width="25%" valign="top"><a href="https://github.com/hemavardhanjuvvi/probemux"><img src="https://raw.githubusercontent.com/hemavardhanjuvvi/Crosscurrents/main/img/probemux.png" alt="ProbeMux"></a><br><sub>Why a long probe cannot tell two microRNAs apart<br><a href="https://github.com/hemavardhanjuvvi/probemux">Code</a></sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="https://hemavardhan.itch.io/grand-traffic-auto-bengaluru"><img src="https://raw.githubusercontent.com/hemavardhanjuvvi/Crosscurrents/main/img/navigator.png" alt="Unmarked Road Navigator"></a><br><sub>A car that drives Bengaluru roads without lane markings, in simulation<br><a href="https://hemavardhan.itch.io/grand-traffic-auto-bengaluru">Play it</a> · <a href="https://github.com/hemavardhanjuvvi/unmarked-road-navigator-bengaluru">Code</a></sub></td>
+<td width="25%" valign="top"><a href="https://hemavardhanjuvvi.github.io/f16-class-larger-wing/portfolio/"><img src="https://raw.githubusercontent.com/hemavardhanjuvvi/Crosscurrents/main/img/f16-wing.png" alt="F-16-class jet with a larger wing"></a><br><sub>What a 25% larger wing buys an F-16-class jet, and what it costs<br><a href="https://hemavardhanjuvvi.github.io/f16-class-larger-wing/portfolio/">Results</a> · <a href="https://github.com/hemavardhanjuvvi/f16-class-larger-wing">Code</a></sub></td>
+<td width="25%" valign="top"><a href="https://github.com/hemavardhanjuvvi/Apex-V6"><img src="https://raw.githubusercontent.com/hemavardhanjuvvi/Crosscurrents/main/img/apex-v6.png" alt="Apex-V6"></a><br><sub>A turbocharged V6 modelled in SOLIDWORKS<br><a href="https://github.com/hemavardhanjuvvi/Apex-V6">CAD files</a></sub></td>
 <td width="25%" valign="top"><a href="https://hemavardhanjuvvi.github.io/BrazeCore/"><img src="https://raw.githubusercontent.com/hemavardhanjuvvi/Crosscurrents/main/img/brazecore.png" alt="BrazeCore"></a><br><sub>A 5 kW heat exchanger, from sizing to SOLIDWORKS drawings<br><a href="https://hemavardhanjuvvi.github.io/BrazeCore/">Live demo</a> · <a href="https://github.com/hemavardhanjuvvi/BrazeCore">Code</a></sub></td>
 </tr>
 <tr>
@@ -27,10 +33,11 @@ Heat Transfer & Thermofluids · Mechanics & Materials · Biomechanics · Robotic
 </tr>
 </table>
 
-More about each one: [**Crosscurrents**](https://github.com/hemavardhanjuvvi/Crosscurrents). Also in CAD: [Apex-V6](https://github.com/hemavardhanjuvvi/Apex-V6), a turbocharged V6 modelled in SOLIDWORKS.
+More about each one: [**Crosscurrents**](https://github.com/hemavardhanjuvvi/Crosscurrents)
 
 ### 🌍 Merged into Other Projects
 
+- [**pyomeca**](https://github.com/pyomeca/pyomeca/pull/150) · the yxz and zyzz joint angle sequences now give correct angles
 - [**AeroSandbox**](https://github.com/peterdsharpe/AeroSandbox/pull/202) · corrected the wing leading edge mass estimate for human-powered aircraft
 - [**TESPy**](https://github.com/oemof/tespy/pull/1173) · corrected the friction factor equations in the docs
 - [**svMultiPhysics**](https://github.com/SimVascular/svMultiPhysics/pull/898) · the tool that compares solver histories no longer accepts malformed rows
